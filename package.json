@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-advanced-search-tiktok-api",
-	"version": "0.1.1",
+	"version": "0.1.2",
 	"description": "TikTok Search Scraper - Explore, discover, and analyze TikTok content with ease. Gain valuable insights and optimize your marketing efforts. Provides no-watermark download link.",
 	"keywords": [
 		"n8n-community-node-package",
