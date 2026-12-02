@@ -67,7 +67,7 @@
 	"homepage": "https://apify.com/novi/advanced-search-tiktok-api?fpr=7hce1m",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/novii-dev/n8n-node-advanced-search-tiktok-api.git"
+		"url": "git+https://github.com/novii-dev/n8n-node-advanced-search-tiktok-api.git"
 	},
 	"bugs": {
 		"url": "https://apify.com/novi/advanced-search-tiktok-api/issues"
